@@ -1,0 +1,19 @@
+body {
+  margin: 0 auto;
+}
+a {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+p,
+a,
+h1,
+h2,
+button {
+  line-height: 1;
+  margin: 0;
+}
+button {
+  cursor: pointer;
+}
