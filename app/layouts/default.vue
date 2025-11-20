@@ -2,7 +2,7 @@
 
 <template>
   <app-header />
-  <slot></slot>
+  <nuxt-page />
   <app-footer />
 </template>
 

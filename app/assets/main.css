@@ -1,0 +1,30 @@
+:root {
+  --color-pink: #e2beff;
+  --color-black: #101010;
+  --color-white: #ffffff;
+}
+
+@font-face {
+  font-family: "TT Commons";
+  src: url("~/assets/fonts/TTCommons-Regular.ttf") format("truetype");
+}
+
+body {
+  font-family: "TT Commons", sans-serif;
+  font-weight: 400;
+}
+
+.font-xxl {
+  font-size: 122px;
+}
+.font-lg {
+  font-size: 84px;
+}
+.underline {
+  text-decoration: underline;
+}
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}

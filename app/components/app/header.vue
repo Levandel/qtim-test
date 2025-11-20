@@ -3,13 +3,13 @@
 <template>
   <div class="container">
     <header class="app-header">
-      <nuxt-link class="app-header__logo">
+      <nuxt-link class="app-header__logo" to="/">
         <nuxt-img src="/images/logo.webp" alt="logo" />
       </nuxt-link>
 
       <nav class="app-header__navigation">
-        <nuxt-link to="/works"> Works </nuxt-link>
-        <nuxt-link to="/about"> About </nuxt-link>
+        <nuxt-link to=""> Works </nuxt-link>
+        <nuxt-link to=""> About </nuxt-link>
       </nav>
 
       <div class="app-header__profile">

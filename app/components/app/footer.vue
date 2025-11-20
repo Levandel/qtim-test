@@ -10,7 +10,7 @@ const LINKS_RIGHT = ["Behance", "Linkedin", "Privacy Policy"];
         <div class="app-footer__top">
           <div class="app-footer__top-left">
             <p>Is there a project?</p>
-            <p class="font-large underline">
+            <p class="font-xxl underline">
               Let’s work <br />
               together
             </p>
@@ -132,7 +132,7 @@ const LINKS_RIGHT = ["Behance", "Linkedin", "Privacy Policy"];
 
     &-circle {
       left: 50%;
-      bottom: 0;
+      bottom: -30px;
       position: absolute;
       width: 358px;
       height: 358px;
